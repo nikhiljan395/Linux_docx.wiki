@@ -84,3 +84,32 @@
 ## select employee_id, first_name, last_name, job_id, salary, department_id from employees where last_name like '%n';
 
 <img width="1626" height="665" alt="image" src="https://github.com/user-attachments/assets/d9398ed6-4cbe-43dd-880d-aab050abf01b" />
+
+
+# Display employees whose first_name contains the letter ‘e’.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id from employees where first_name like '%e%';
+
+<img width="1069" height="523" alt="image" src="https://github.com/user-attachments/assets/270feffb-4c6d-451d-8cc3-fe9fd0ccf727" />
+
+# Display employees whose manager_id is null.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id, manager_id from employees where manager_id is null;
+
+<img width="1077" height="335" alt="image" src="https://github.com/user-attachments/assets/062201e9-d089-40c7-8a89-0cbb59bd5706" />
+
+
+# Display employees whose commission_pct is not null.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id, manager_id, comission_pct from employees commission_pct is not null;
+
+<img width="1303" height="631" alt="image" src="https://github.com/user-attachments/assets/8d633e65-5b71-40bb-b19f-9ab1d2167cd3" />
+
+
+# Display employees who have job_id = 'SA_MAN' and salary greater then 10000.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id from employees where job_id like 'SA_MAN';
+
+<img width="1067" height="432" alt="image" src="https://github.com/user-attachments/assets/b11dbc73-b5f2-4b0c-b4a7-9596d7d3cebc" />
+
+
