@@ -1,0 +1,1 @@
+#Display all columns from the employees table.
