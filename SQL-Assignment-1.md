@@ -58,4 +58,29 @@
 
 <img width="1270" height="968" alt="image" src="https://github.com/user-attachments/assets/945ab748-1642-4c10-a793-1db0c9986608" />
 
+# Display employees whose department_id is not 50.
 
+## select employee_id, first_name, last_name, job_id, salary, department_id from employees where department_id!=50;
+
+<img width="1883" height="996" alt="image" src="https://github.com/user-attachments/assets/5d9e7b85-ba20-4323-8cfb-2a7336978e44" />
+
+
+# Display employees whose job_id is not 'SA_REP'.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id from employees where job_id!='SA_REP';
+
+<img width="1623" height="996" alt="image" src="https://github.com/user-attachments/assets/2ad53917-f043-4200-8e85-6586bc646b5d" />
+
+
+# Display employees whose first_name starts with ‘A’.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id from employees where first_name like 'A%';
+
+<img width="1256" height="833" alt="image" src="https://github.com/user-attachments/assets/bd665613-5e07-4984-807f-02a1b2ef8c82" />
+
+
+# Display employees whose last_name ends with ‘n’.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id from employees where last_name like '%n';
+
+<img width="1626" height="665" alt="image" src="https://github.com/user-attachments/assets/d9398ed6-4cbe-43dd-880d-aab050abf01b" />
