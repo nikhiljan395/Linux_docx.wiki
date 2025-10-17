@@ -113,3 +113,24 @@
 <img width="1067" height="432" alt="image" src="https://github.com/user-attachments/assets/b11dbc73-b5f2-4b0c-b4a7-9596d7d3cebc" />
 
 
+# Display employees who have department_id is 60 or job_id is 'IT_PROG'.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id from employees where department_id=60 or job_id like 'IT_PROG';
+
+<img width="1094" height="456" alt="image" src="https://github.com/user-attachments/assets/01b85300-4b30-417a-8adf-364285b25fef" />
+
+
+# Display employees whose department_id is between 40 and 100.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id from employees where department_id between 40 and 100.
+
+<img width="1086" height="562" alt="image" src="https://github.com/user-attachments/assets/4192def8-8ef0-416f-a6b7-b5e61f548c88" />
+
+
+# Display employees who do not have any commission_pct assigned.
+
+## select employee_id, first_name, last_name, job_id, salary, department_id, commission_pct from employees where commission_pct is null.
+
+<img width="1079" height="460" alt="image" src="https://github.com/user-attachments/assets/8b011c0f-aa72-4461-9b0d-04b4057365fe" />
+
+
