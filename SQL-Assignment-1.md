@@ -10,3 +10,12 @@
 ## select first_name,last_name from employees
 
 <img width="939" height="563" alt="image" src="https://github.com/user-attachments/assets/b0273f1b-db19-4c8d-a463-b4515d8a5a2a" />
+
+
+# Display the employee_id, job_id, and salary of all employees.
+
+## select employee_id,job_id,salary from employees
+
+<img width="991" height="530" alt="image" src="https://github.com/user-attachments/assets/a504b526-33ef-4f0a-b3f3-2b16c4cb1989" />
+
+
