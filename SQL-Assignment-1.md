@@ -19,3 +19,10 @@
 <img width="991" height="530" alt="image" src="https://github.com/user-attachments/assets/a504b526-33ef-4f0a-b3f3-2b16c4cb1989" />
 
 
+# Display employees whose salary is greater than 10000.
+
+## select employee_id,first_name,last_name,job_id,salary from employees where salary>=10000
+
+<img width="1089" height="544" alt="image" src="https://github.com/user-attachments/assets/74ffa4e6-6116-4f81-87af-f67db49c4db1" />
+
+# 
