@@ -25,4 +25,14 @@
 
 <img width="1089" height="544" alt="image" src="https://github.com/user-attachments/assets/74ffa4e6-6116-4f81-87af-f67db49c4db1" />
 
-# 
+# Display employees whose salary is less than 5000.
+
+## select employee_id,first_name,last_name,job_id,salary from employees where salary<=5000
+
+<img width="1082" height="578" alt="image" src="https://github.com/user-attachments/assets/3fa8f4ae-f882-4c99-a711-7d0938fdfc43" />
+
+# Display employees who belong to department_id = 90.
+
+## select employee_id,first_name,last_name,job_id,salary from employees where department_id=90
+
+<img width="1079" height="286" alt="image" src="https://github.com/user-attachments/assets/7125f57a-606f-49ea-a4a2-4f74736c9930" />
