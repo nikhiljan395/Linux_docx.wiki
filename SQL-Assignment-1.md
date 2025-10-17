@@ -1,38 +1,61 @@
 # Display all columns from the employees table.
 
-## desc employees
+## desc employees;
 
 <img width="968" height="559" alt="image" src="https://github.com/user-attachments/assets/8f538c11-eb41-4208-a9d6-ad53bf6aec2b" />
 
 
 # Display the first_name and last_name of all employees.
 
-## select first_name,last_name from employees
+## select first_name,last_name from employees;
 
 <img width="939" height="563" alt="image" src="https://github.com/user-attachments/assets/b0273f1b-db19-4c8d-a463-b4515d8a5a2a" />
 
 
 # Display the employee_id, job_id, and salary of all employees.
 
-## select employee_id,job_id,salary from employees
+## select employee_id,job_id,salary from employees;
 
 <img width="991" height="530" alt="image" src="https://github.com/user-attachments/assets/a504b526-33ef-4f0a-b3f3-2b16c4cb1989" />
 
 
 # Display employees whose salary is greater than 10000.
 
-## select employee_id,first_name,last_name,job_id,salary from employees where salary>=10000
+## select employee_id,first_name,last_name,job_id,salary from employees where salary>=10000;
 
 <img width="1089" height="544" alt="image" src="https://github.com/user-attachments/assets/74ffa4e6-6116-4f81-87af-f67db49c4db1" />
 
 # Display employees whose salary is less than 5000.
 
-## select employee_id,first_name,last_name,job_id,salary from employees where salary<=5000
+## select employee_id,first_name,last_name,job_id,salary from employees where salary<=5000;
 
 <img width="1082" height="578" alt="image" src="https://github.com/user-attachments/assets/3fa8f4ae-f882-4c99-a711-7d0938fdfc43" />
 
 # Display employees who belong to department_id = 90.
 
-## select employee_id,first_name,last_name,job_id,salary from employees where department_id=90
+## select employee_id,first_name,last_name,job_id,salary from employees where department_id=90;
 
 <img width="1079" height="286" alt="image" src="https://github.com/user-attachments/assets/7125f57a-606f-49ea-a4a2-4f74736c9930" />
+
+# Display employees who work as 'IT_PROG'.
+
+## select employee_id,first_name,last_name,job_id,salary from employees where job_id='IT_PROG;
+
+<img width="1087" height="310" alt="image" src="https://github.com/user-attachments/assets/112a0a66-e02b-473c-bb08-b06f92435d89" />
+
+
+# Display employees whose salary is between 8000 and 12000.
+
+## select employee_id,first_name,last_name,job_id,salary from employees where salary between 8000 and 12000;
+
+
+<img width="1084" height="572" alt="image" src="https://github.com/user-attachments/assets/16403551-9d70-46fa-ab44-58326aef4f83" />
+
+
+# Display employees whose department_id is 10, 20, 30.
+
+## select employee_id,first_name,last_name,job_id,salary,department_id from employees where department_id in (10,20,30);
+
+<img width="1270" height="968" alt="image" src="https://github.com/user-attachments/assets/945ab748-1642-4c10-a793-1db0c9986608" />
+
+
